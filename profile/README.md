@@ -3,9 +3,10 @@
 
   <br /><br />
 
-  <img src="https://www.dei3c.com/assets/img/logo-dark-full-v8.webp" alt="得翼科技 Logo" width="84" />
-
-  <h1>得翼科技有限公司 | Deitech Co., Ltd.</h1>
+  <h1>
+    <img src="https://www.dei3c.com/assets/img/logo-dark-full-v8.webp" alt="得翼科技 Logo" height="40" align="absmiddle" />
+    &nbsp;得翼科技有限公司 | Deitech Co., Ltd.
+  </h1>
 
   <p>
     創立於 2000 年・深耕桃園中壢的電腦銷售、客製組裝、故障檢修資料救援，與企業 IT／NAS 維護專家
