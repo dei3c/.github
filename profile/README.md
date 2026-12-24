@@ -4,7 +4,7 @@
   <br /><br />
 
   <h1>
-    <img src="https://www.dei3c.com/assets/img/logo-dark-full-v8.webp" alt="得翼科技 Logo" height="40" align="absmiddle" />
+    <img src="https://www.dei3c.com/assets/img/logo-dark-emblem-v8.webp" alt="得翼科技 Logo" height="40" align="absmiddle" />
     &nbsp;得翼科技有限公司 | Deitech Co., Ltd.
   </h1>
 
